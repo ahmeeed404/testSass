@@ -1,0 +1,12 @@
+#mainNavbar{
+    .active{
+        font-weight: bolder;
+        font-size: large;
+    }
+}
+
+@media (max-width:425px){
+    nav{
+        width: 100%;
+    }
+}
